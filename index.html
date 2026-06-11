@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Medical Assistant Bot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <div class="badge-row">
+            <div class="project-number">02</div>
+            <span class="pill">Healthcare + Vision + Safety</span>
+          </div>
+          <h1 id="page-title">AI Medical Assistant Bot</h1>
+          <p>
+            A safe, interactive assistant for symptoms, medical report summaries,
+            image triage notes, and patient-friendly explanations.
+          </p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-card">
+            <div class="cross">+</div>
+            <div class="pulse-line">
+              <span></span><i></i><span></span><i></i><span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="notice">
+        <strong>Safety notice:</strong>
+        This assistant is for educational and preliminary support only. It is not
+        a substitute for a qualified doctor. Call local emergency services for
+        severe, sudden, or life-threatening symptoms.
+      </section>
+
+      <section class="dashboard" aria-label="Medical assistant dashboard">
+        <aside class="panel intake-panel">
+          <div class="panel-heading">
+            <span class="dot"></span>
+            <h2>Patient Context</h2>
+          </div>
+
+          <label for="patient-name">Patient name</label>
+          <input id="patient-name" type="text" placeholder="Optional" />
+
+          <label for="age">Age</label>
+          <input id="age" type="number" min="0" max="120" placeholder="32" />
+
+          <label for="mode">Assistant mode</label>
+          <select id="mode">
+            <option value="symptoms">Symptom conversation</option>
+            <option value="report">Medical report explainer</option>
+            <option value="medicine">Medicine information</option>
+            <option value="skin">Skin image triage</option>
+          </select>
+
+          <label for="concern">Primary concern</label>
+          <textarea
+            id="concern"
+            rows="5"
+            placeholder="Describe symptoms, report values, medicine name, or image concern..."
+          ></textarea>
+
+          <div class="upload-box" id="upload-box">
+            <input id="file-input" type="file" accept="image/*,.pdf,.txt" />
+            <div>
+              <strong>Upload image or report</strong>
+              <span id="file-label">PNG, JPG, PDF, or TXT</span>
+            </div>
+          </div>
+
+          <button class="primary-button" id="analyze-button" type="button">
+            Analyze Context
+          </button>
+        </aside>
+
+        <section class="panel chat-panel" aria-labelledby="chat-title">
+          <div class="panel-heading chat-heading">
+            <div>
+              <span class="dot"></span>
+              <h2 id="chat-title">Chatbot</h2>
+            </div>
+            <span class="status">Safe response mode</span>
+          </div>
+
+          <div class="chat-log" id="chat-log" aria-live="polite"></div>
+
+          <form class="chat-form" id="chat-form">
+            <input
+              id="chat-input"
+              type="text"
+              autocomplete="off"
+              placeholder="Ask about symptoms, reports, medicine, or next steps..."
+            />
+            <button type="submit">Send</button>
+          </form>
+        </section>
+      </section>
+
+      <section class="features" aria-label="Expected features">
+        <article>
+          <span class="dot"></span>
+          <h3>Symptom Chat</h3>
+          <p>Guided questions, simple explanations, and safe response boundaries.</p>
+        </article>
+        <article>
+          <span class="dot"></span>
+          <h3>Report Summary</h3>
+          <p>Patient-friendly interpretation for common lab values and notes.</p>
+        </article>
+        <article>
+          <span class="dot"></span>
+          <h3>Red Flags</h3>
+          <p>Emergency warning detection for chest pain, stroke signs, severe breathing trouble, and more.</p>
+        </article>
+        <article>
+          <span class="dot"></span>
+          <h3>Privacy First</h3>
+          <p>Uploaded files stay in this browser demo and are not sent to a server.</p>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
